@@ -31,8 +31,8 @@ Each note adds one line to the log with latency, tokens, estimated cost, attempt
 | | Last run |
 |---|---|
 | Checks passed | 8 of 8 |
-| Latency per note | 2.6 to 3.7 s |
-| Cost for all five notes | $0.0085 |
+| Latency per note | 2.7 to 5.4 s |
+| Cost for all five notes | $0.0082 |
 
 The model does not accept `temperature`, so I measured stability by repeating runs. Every check passed for 118 of 118 replies at `low` reasoning effort, and for 77 of 80 with reasoning switched off, which was about 0.7 s faster at the median. I kept `low`: two of the three misses left "pause before the contrast CT" out of the follow-up actions. Two more `low` requests never connected because of my unstable network. They ended in the visible fallback, not in empty results.
 

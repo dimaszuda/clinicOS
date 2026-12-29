@@ -39,10 +39,10 @@
       }
     ],
     "allergies_or_warnings": [
-      "Amlodipin wegen Knochelodem vor 2 Wochen selbst abgesetzt."
+      "Amlodipin: wegen Knochelodem vor 2 Wochen selbst abgesetzt."
     ],
     "follow_up_actions": [
-      "Umstellung auf Ramipril 5mg + HCT 12.5mg nur besprochen."
+      "Umstellung auf Ramipril 5mg + HCT 12.5mg besprochen."
     ],
     "uncertainty_flags": [
       "Die Umstellung auf Ramipril 5mg + HCT 12.5mg wurde nur besprochen; die Umsetzung ist unklar."
@@ -56,8 +56,9 @@
       "Termin zur Nachsorge am kommenden Dienstag."
     ],
     "uncertainty_flags": [
-      "Die Angaben zum KH-Aufenthalt letzte Woche wg. Sturz stammen von Angehoerigen; der Brief liegt noch nicht vor.",
-      "Keine neuen Medikamente bekannt; die bestehende Medikation ist unklar.",
+      "Die Angaben stammen aus telefonischer Rueckfrage Angehoerige.",
+      "Patientin war letzte Woche im KH wg. Sturz; Brief liegt noch nicht vor.",
+      "Keine neuen Medikamente bekannt; die bestehende Medikation ist nicht angegeben.",
       "Das Datum des Termins zur Nachsorge am kommenden Dienstag ist unklar.",
       "Keine Angaben zu Allergien oder Warnhinweisen in der Notiz."
     ]
@@ -78,7 +79,7 @@
       "Kontrolle nur bei Persistenz."
     ],
     "uncertainty_flags": [
-      "Die Penicillinallergie ist nicht gesichert."
+      "Penicillinallergie ist nicht gesichert."
     ]
   },
   "note_05": {
@@ -96,9 +97,8 @@
       "Dosierung und genauer Termin muessen mit der Praxis verifiziert werden."
     ],
     "uncertainty_flags": [
-      "Der Medikamentenname „Metf...“ ist unvollstaendig.",
-      "Die Dosierung „1000?“ ist unklar und die Einheit fehlt.",
-      "Die Pause von „Metf...“ vor KM-CT muss verifiziert werden.",
+      "Der Name „Metf...“ ist unleserlich und unvollstaendig.",
+      "Die Dosierung „1000?“ ist unklar; die Einnahme und die Pause sind zu verifizieren.",
       "Beim Termin „14.05.“ fehlt das Jahr; der genaue Termin muss verifiziert werden.",
       "Keine Angaben zu Allergien oder Warnhinweisen in der Notiz."
     ]
