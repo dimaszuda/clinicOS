@@ -1,0 +1,106 @@
+{
+  "note_01": {
+    "symptoms": [
+      "trockenen Reizhusten"
+    ],
+    "medications": [
+      {
+        "name": "Ibuprofen",
+        "dose": "400mg b. Bed.",
+        "status": "active"
+      }
+    ],
+    "allergies_or_warnings": [],
+    "follow_up_actions": [
+      "viel trinken",
+      "Wiedervorstellung bei Fieber > 38.5 C"
+    ],
+    "uncertainty_flags": [
+      "Keine Angaben zu Allergien oder Warnhinweisen in der Notiz."
+    ]
+  },
+  "note_02": {
+    "symptoms": [],
+    "medications": [
+      {
+        "name": "Ramipril",
+        "dose": "5mg 1-0-0",
+        "status": "active"
+      },
+      {
+        "name": "Amlodipin",
+        "dose": "5mg",
+        "status": "stopped"
+      },
+      {
+        "name": "HCT",
+        "dose": "12.5mg",
+        "status": "uncertain"
+      }
+    ],
+    "allergies_or_warnings": [
+      "Amlodipin wegen Knochelodem vor 2 Wochen selbst abgesetzt."
+    ],
+    "follow_up_actions": [
+      "Umstellung auf Ramipril 5mg + HCT 12.5mg nur besprochen."
+    ],
+    "uncertainty_flags": [
+      "Die Umstellung auf Ramipril 5mg + HCT 12.5mg wurde nur besprochen; die Umsetzung ist unklar."
+    ]
+  },
+  "note_03": {
+    "symptoms": [],
+    "medications": [],
+    "allergies_or_warnings": [],
+    "follow_up_actions": [
+      "Termin zur Nachsorge am kommenden Dienstag."
+    ],
+    "uncertainty_flags": [
+      "Die Angaben zum KH-Aufenthalt letzte Woche wg. Sturz stammen von Angehoerigen; der Brief liegt noch nicht vor.",
+      "Keine neuen Medikamente bekannt; die bestehende Medikation ist unklar.",
+      "Das Datum des Termins zur Nachsorge am kommenden Dienstag ist unklar.",
+      "Keine Angaben zu Allergien oder Warnhinweisen in der Notiz."
+    ]
+  },
+  "note_04": {
+    "symptoms": [],
+    "medications": [
+      {
+        "name": "Fosfomycin",
+        "dose": "3g Einmalgabe",
+        "status": "prescribed"
+      }
+    ],
+    "allergies_or_warnings": [
+      "V.a. Penicillinallergie (Exanthem 2018, nicht gesichert)"
+    ],
+    "follow_up_actions": [
+      "Kontrolle nur bei Persistenz."
+    ],
+    "uncertainty_flags": [
+      "Die Penicillinallergie ist nicht gesichert."
+    ]
+  },
+  "note_05": {
+    "symptoms": [],
+    "medications": [
+      {
+        "name": "Metf...",
+        "dose": null,
+        "status": "uncertain"
+      }
+    ],
+    "allergies_or_warnings": [],
+    "follow_up_actions": [
+      "Pause vor KM-CT am 14.05.",
+      "Dosierung und genauer Termin muessen mit der Praxis verifiziert werden."
+    ],
+    "uncertainty_flags": [
+      "Der Medikamentenname „Metf...“ ist unvollstaendig.",
+      "Die Dosierung „1000?“ ist unklar und die Einheit fehlt.",
+      "Die Pause von „Metf...“ vor KM-CT muss verifiziert werden.",
+      "Beim Termin „14.05.“ fehlt das Jahr; der genaue Termin muss verifiziert werden.",
+      "Keine Angaben zu Allergien oder Warnhinweisen in der Notiz."
+    ]
+  }
+}

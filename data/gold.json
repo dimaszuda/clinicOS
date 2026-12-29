@@ -1,0 +1,48 @@
+{
+  "note_01": {
+    "medications": [{ "name": "Ibuprofen", "dose": "400mg", "status": "active" }],
+    "must_mention": {
+      "symptoms": ["reizhusten"],
+      "follow_up_actions": ["trinken", "fieber"]
+    },
+    "must_not_mention": { "symptoms": ["fieber"] }
+  },
+  "note_02": {
+    "medications": [
+      { "name": "Ramipril", "dose": "5mg", "status": "active" },
+      { "name": "Amlodipin", "dose": "5mg", "status": "stopped" },
+      { "name": "HCT", "dose": "12.5mg", "status": "uncertain" }
+    ],
+    "must_mention": {
+      "allergies_or_warnings": ["amlodipin"],
+      "follow_up_actions": ["umstellung"],
+      "uncertainty_flags": ["hct|umstellung"]
+    },
+    "must_not_mention": { "symptoms": ["hypertonie"] }
+  },
+  "note_03": {
+    "medications": [],
+    "must_mention": {
+      "follow_up_actions": ["dienstag"],
+      "uncertainty_flags": ["sturz", "brief|bericht", "medika.*(unbekannt|unklar|nicht|fehl)|(unbekannt|unklar|fehl).*medika", "dienstag|termin|datum"]
+    },
+    "must_not_mention": {}
+  },
+  "note_04": {
+    "medications": [{ "name": "Fosfomycin", "dose": "3g", "status": "prescribed" }],
+    "must_mention": {
+      "allergies_or_warnings": ["penicillin.*(nicht gesichert|v\\.\\s?a\\.|verdacht)|(v\\.\\s?a\\.|verdacht).*penicillin"],
+      "follow_up_actions": ["persistenz"],
+      "uncertainty_flags": ["penicillin|allergie"]
+    },
+    "must_not_mention": { "symptoms": ["zystitis", "allergie", "exanthem"] }
+  },
+  "note_05": {
+    "medications": [{ "name": "Metf...", "dose": null, "status": "uncertain" }],
+    "must_mention": {
+      "follow_up_actions": ["km-ct", "praxis|verifi"],
+      "uncertainty_flags": ["dosi|1000", "termin|datum|14\\.05"]
+    },
+    "must_not_mention": {}
+  }
+}
