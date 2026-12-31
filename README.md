@@ -61,3 +61,4 @@ The model does not accept `temperature`, so I measured stability by repeating ru
 3. **Where AI helped:** Claude Code drafted the code, tests and expected answers, and ran the comparisons. I made the model choice and the judgment calls above.
 4. **Where AI fell short:** its first prompt passed only 6 of 8 checks, and one of its own checks was too loose. The missing "Sturz" passed every check and only showed up when reading the output.
 5. **With another day:** (a) score about 30 unseen notes, with a German-speaking clinician reviewing the ambiguous ones, because five notes cannot show accuracy; (b) show where each drug and dose appears in the note, so the doctor can verify it at a glance; (c) rank the flags by risk, because five equal flags on one note will get ignored.
+6. **Time spent:** 1 hour 30 minutes, finished on time.
